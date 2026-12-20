@@ -141,3 +141,6 @@ vite.config.ts.timestamp-*
 # Generated data files
 data/*.json
 !data/.gitkeep
+
+# Next.js generated TypeScript declarations
+next-env.d.ts
