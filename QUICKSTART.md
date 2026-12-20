@@ -4,7 +4,7 @@ Get your Investment Tracker up and running in minutes!
 
 ## Prerequisites
 
-- Node.js 18+ installed
+- Node.js 24 LTS installed
 - A Firebase account (free tier is sufficient)
 - Git installed
 

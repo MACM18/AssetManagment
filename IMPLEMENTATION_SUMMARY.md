@@ -123,7 +123,7 @@ AssetManagment/
 - **Manual**: workflow_dispatch enabled
 - **Actions**:
   1. Checkout repository
-  2. Setup Node.js 20
+  2. Setup Node.js 24 LTS
   3. Install dependencies
   4. Run data collection script
   5. Commit and push data
@@ -137,7 +137,7 @@ AssetManagment/
   - FIREBASE_STORAGE_BUCKET
 - **Actions**:
   1. Checkout repository
-  2. Setup Node.js 20
+  2. Setup Node.js 24 LTS
   3. Install dependencies
   4. Create service account file
   5. Run export script
